@@ -6,6 +6,20 @@ It is designed for manufacturing environments where material stock is maintained
 
 > **Privacy note:** The included dataset is fully synthetic. No real company data is used in this repository.
 
+## Screenshots
+
+### Dashboard overview
+
+![Dashboard overview](docs/screenshots/dashboard-overview.png)
+
+### Traceability search
+
+![Traceability search](docs/screenshots/traceability-search.png)
+
+### Data-quality report
+
+![Data-quality report](docs/screenshots/data-quality-report.png)
+
 ## Problem
 
 Inventory spreadsheets often contain:
@@ -58,6 +72,11 @@ manufacturing-inventory-dashboard/
 ├── README.md
 ├── data/
 │   └── sample_inventory.csv
+├── docs/
+│   └── screenshots/
+│       ├── dashboard-overview.png
+│       ├── traceability-search.png
+│       └── data-quality-report.png
 └── tests/
     └── test_inventory_core.py
 ```
@@ -65,8 +84,8 @@ manufacturing-inventory-dashboard/
 ## Run locally
 
 ```bash
-git clone https://github.com/Vishal14tech/manufacturing-inventory-dashboard.git
-cd manufacturing-inventory-dashboard
+git clone https://github.com/Vishal14tech/Manufacturing-Inventory-dashboard.git
+cd Manufacturing-Inventory-dashboard
 python -m venv .venv
 ```
 
