@@ -99,6 +99,11 @@ with left:
         labels={"grade": "Grade", "weight_kg": "Weight (kg)"},
     )
     fig.update_traces(texttemplate="%{text:.1f}%", textposition="outside")
+    fig.update_xaxes(
+        type="category",
+        categoryorder="array",
+        categoryarray=grade_summary["grade"].tolist(),
+    )
     st.plotly_chart(fig, use_container_width=True)
 
 with right:
